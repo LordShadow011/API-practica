@@ -14,7 +14,5 @@ app.get("/", (req, res) => {
   res.json({ message: "API activa" });
 });
 app.listen(PORT, () => {
-  console.log(
-    "falla si no lo lees este mensaje \ncomo si lo leiste  ahi te va el local host\nhttp://localhost:" + PORT,
-  );
+  console.log("Servidor corriendo en http://localhost:" + PORT);
 });
